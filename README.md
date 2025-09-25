@@ -1,5 +1,5 @@
 
-# Docker Multi Arch build and push
+# Docker Multi Arch build and push AL2023
 ```
 #build
 docker build -f DockerfileAL2023 -t public.ecr.aws/parikshit/lustre-client:arm64-al2023 --build-arg ARCH=arm64/ .
@@ -20,7 +20,7 @@ docker manifest push public.ecr.aws/parikshit/lustre-client:al2023
 
 
 
-# Docker Multi Arch build and push
+# Docker Multi Arch build and push AL2
 ```
 #build
 docker build -f DockerfileAL2 -t public.ecr.aws/parikshit/lustre-client:arm64-al2 --build-arg ARCH=arm64/ .
