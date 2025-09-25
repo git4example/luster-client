@@ -1,0 +1,10 @@
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023
+
+# Update the system
+RUN dnf update -y
+
+# Install lustre-client
+RUN dnf install -y lustre-client
+
+# Optional: Clean up package cache to reduce image size
+RUN dnf clean all

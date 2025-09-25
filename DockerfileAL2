@@ -1,0 +1,10 @@
+FROM public.ecr.aws/amazonlinux/amazonlinux:2
+
+# Update the system
+RUN yum update -y
+
+# Install lustre-client
+RUN amazon-linux-extras install -y lustre
+
+# Optional: Clean up package cache to reduce image size
+RUN yum clean all
